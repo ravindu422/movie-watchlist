@@ -10,4 +10,7 @@ export const logger = {
     error(message) {
         console.error(styleText('red', message), ...details);
     },
+    system(message) {
+        console.log(styleText('magenta', message));
+    }
 };
